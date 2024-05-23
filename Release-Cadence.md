@@ -1,0 +1,5 @@
+The Forest City Labs Framework versions follow strict [semantic versioning](https://semver.org/) guidelines and are released on a predictable schedule with set maintenance windows so that our users can effectively plan their use and adoption of new versions.
+
+There are _two_ phases of support for every minor release, full support and maintenance support. During the **full support** phase both bug and security issues will be patched, during the **maintenance support** phase only security issues will be patched. Full support will always be offered on the latest minor version, when a new minor version is released the previous version will remain on maintenance support until the next minor version after that.
+
+A new major version will release every 12 months and a new minor version every 3 months. Once a new major version is released there will be no more minor versions released under the previous major version.
